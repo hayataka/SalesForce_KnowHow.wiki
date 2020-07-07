@@ -11,6 +11,8 @@
 1. google/AWS/salesforceなどクラウドサービス対応のための仕組み
 
 
-TrailHead内でSAML検索して関係するモジュールの下記について
-[Salesforce Identityの概要](https://trailhead.salesforce.com/ja/content/learn/modules/identity_basics/identity_basics_product)
-これは、SalesForce側にIdP（認証処理を行うところ）を設定しているように見える
+TrailHead内でSAML検索して関係するモジュールの下記について  
+[Salesforce Identityの概要](https://trailhead.salesforce.com/ja/content/learn/modules/identity_basics/identity_basics_product)  
+これは、SalesForce側にIdP（認証処理を行うところ）を設定しているように見える  
+外部サイト側をIdPにしている例は下記を参照  
+[Azure AD と Salesforce を SAML 連携し IdP-Initiated のシングル サインオン構成を一から構築する。](https://qiita.com/Shinya-Yamaguchi/items/cb866bfe36c775ce76a7)  
