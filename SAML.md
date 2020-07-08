@@ -37,3 +37,11 @@ https://trailhead.salesforce.com/ja/content/learn/modules/identity_login/identit
 
 memo: MyDomainはTrailHead PlayGroundでは実施できない  
 [[私のドメイン] を使用したログインプロセスのカスタマイズ](https://trailhead.salesforce.com/ja/content/learn/modules/identity_login/identity_login_my_domain)
+
+
+# SSOの設定
+[内部ユーザのシングルサインオンの設定](https://trailhead.salesforce.com/ja/content/learn/modules/identity_login/identity_login_sso)  
+> このモジュールを完了すると、次のことができるようになります。  
+> 統合 ID を作成する。  
+> 外部 ID プロバイダからのシングルサインオンを設定する。  
+> SAML 要求のトラブルシューティングに使用するツールを認識する。  
