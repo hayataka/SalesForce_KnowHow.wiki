@@ -1,5 +1,5 @@
 
-[TrailHead（学習用サイト）](https://trailhead.salesforce.com/ja/home)
+# [TrailHead（学習用サイト）](https://trailhead.salesforce.com/ja/home)
 
 
 trailhead(学習コンテンツ)　->大量にある  
@@ -21,3 +21,43 @@ b) 開発者 (Apex / Visualforce) => プログラミングベースによる画�
 [例](https://trailhead.salesforce.com/ja/users/maekawasystex/trailmixes/for-beginner)
 
 
+***
+
+# 用語について
+SalesForceの日本語訳は少々厄介  
+例：  
+* 取引先＝Accounts
+* 取引先責任者＝Contacts
+* 商談＝Opportunity
+* リード(見込み客） ＝lead 
+* インサイト（知見）= insight
+* 商談成立 ＝ Closed Won
+* 当会計年度 = Current FY
+
+
+***
+
+# 日本語・英語の切替について
+## Trailhead Playgroundで
+英語の環境にして試す必要があります。  
+例： 入力項目で「単数系」「複数系」を入力する欄が日本語だと表示されず英語にする必要がありました  
+
+## 設定方法：
+setup、組織プロファイルー＞組織情報にある言語設定を英語にする  
+（右上ログインユーザのsettingsの個人情報 言語とタイムゾーンの設定ではないので注意）  
+参考：https://dev.classmethod.jp/etc/salesforce-trailhead/  
+
+## trailの日本語・英語切り替え
+例：下記のようなURLがあって日本語の説明だと理解できない場合  
+**jaの箇所をenに変えましょう**
+特にSalesforce内の用語について、英語だとTrailの文章のものがそのまま  
+画面項目にありますが、日本語だと置き換えて探す必要があるためです  
+
+> 　https://trailhead.salesforce.com/ja/content/learn/modules/reports_dashboards?trailmix_creator_id=maekawasystex&trailmix_slug=for-beginner  
+>   　　　　　　　　　　　　　　　　↓  
+> 　https://trailhead.salesforce.com/en/content/learn/modules/reports_dashboards?trailmix_creator_id=maekawasystex&trailmix_slug=for-beginner
+
+
+# SLDS
+Salesforce Lightning Design System の略  
+Salesforce内のcssやデザイン、レイアウトについての知見や指針  
