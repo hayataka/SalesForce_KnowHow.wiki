@@ -16,3 +16,5 @@ TrailHead内でSAML検索して関係するモジュールの下記について
 これは、SalesForce側にIdP（認証処理を行うところ）を設定しているように見える  
 外部サイト側をIdPにしている例は下記を参照  
 [Azure AD と Salesforce を SAML 連携し IdP-Initiated のシングル サインオン構成を一から構築する。](https://qiita.com/Shinya-Yamaguchi/items/cb866bfe36c775ce76a7)  
+
+[シングルサインオン用の SAML 設定](https://help.salesforce.com/articleView?id=sso_saml.htm&type=5)
