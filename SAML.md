@@ -35,4 +35,5 @@ https://trailhead.salesforce.com/ja/content/learn/modules/identity_login/identit
 >  ユーザがソーシャルアカウントのログイン情報を使用して Salesforce 組織にログインできるように、認証プロバイダ (Google や Facebook など) を設定する  
 >  Lightning コンポーネントタブ、Lightning ページ、Lightning アプリケーションビルダー、スタンドアロンアプリケーションで Lightning コンポーネントを使用する  
 
-memo: MyDomainはTrailHead PlayGroundでは実施できない
+memo: MyDomainはTrailHead PlayGroundでは実施できない  
+[[私のドメイン] を使用したログインプロセスのカスタマイズ](https://trailhead.salesforce.com/ja/content/learn/modules/identity_login/identity_login_my_domain)
