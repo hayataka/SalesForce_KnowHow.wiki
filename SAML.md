@@ -34,3 +34,5 @@ https://trailhead.salesforce.com/ja/content/learn/modules/identity_login/identit
 >  外部 ID ベンダを使用したシングルサインオン (SSO) を設定する  
 >  ユーザがソーシャルアカウントのログイン情報を使用して Salesforce 組織にログインできるように、認証プロバイダ (Google や Facebook など) を設定する  
 >  Lightning コンポーネントタブ、Lightning ページ、Lightning アプリケーションビルダー、スタンドアロンアプリケーションで Lightning コンポーネントを使用する  
+
+memo: MyDomainはTrailHead PlayGroundでは実施できない
