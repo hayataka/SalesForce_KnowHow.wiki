@@ -24,4 +24,14 @@ TrailHead内
 
 [シングルサインオン用の SAML 設定](https://help.salesforce.com/articleView?id=sso_saml.htm&type=5)
 
+# MyDomainの設定が必要
 
+https://trailhead.salesforce.com/ja/content/learn/modules/identity_login/identity_login_my_domain  
+> [私のドメイン] サブドメインを設けるのは、利便性や組織のログイン操作のブランド設定だけを目的としているのではありません。  
+> ログインプロセスを細かく制御して、認証を簡素化することも目的としています。  
+> 実際 Salesforce では、次の場合に [私のドメイン] サブドメインを設定する必要があります。  
+
+* 同じブラウザを使用して複数の Salesforce で作業する
+* 外部 ID ベンダを使用したシングルサインオン (SSO) を設定する  
+* ユーザがソーシャルアカウントのログイン情報を使用して Salesforce 組織にログインできるように、認証プロバイダ (Google や Facebook など) を設定する
+* Lightning コンポーネントタブ、Lightning ページ、Lightning アプリケーションビルダー、スタンドアロンアプリケーションで Lightning コンポーネントを使用する
