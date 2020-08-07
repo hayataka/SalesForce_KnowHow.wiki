@@ -47,6 +47,9 @@ setup、組織プロファイルー＞組織情報にある言語設定を英語
 （右上ログインユーザのsettingsの個人情報 言語とタイムゾーンの設定ではないので注意）  
 参考：https://dev.classmethod.jp/etc/salesforce-trailhead/  
 
+memo:データインポートウィザードの使用 の単元で、
+個人設定のLocaleをEnglish(United States) に設定　も必要だった
+
 ## trailの日本語・英語切り替え
 例：下記のようなURLがあって日本語の説明だと理解できない場合  
 **jaの箇所をenに変えましょう**
